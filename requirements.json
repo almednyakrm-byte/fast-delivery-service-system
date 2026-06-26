@@ -1,0 +1,41 @@
+{
+  "project_name": "تطبيق لخدمات التوصيل السريع مع نظام دفع و تتبع الشحنات",
+  "project_type": "delivery_system",
+  "color_palette": "orange-500 and gray-200",
+  "modules": [
+    "orders",
+    "drivers",
+    "customers",
+    "payments"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "order_tracking",
+    "driver_dashboard",
+    "customer_profile",
+    "payment_history"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register"
+    ],
+    "user": [
+      "order_tracking",
+      "customer_profile",
+      "payment_history"
+    ],
+    "admin": [
+      "index",
+      "login",
+      "register",
+      "order_tracking",
+      "driver_dashboard",
+      "customer_profile",
+      "payment_history"
+    ]
+  }
+}
